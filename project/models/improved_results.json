@@ -1,0 +1,32 @@
+{
+  "experiments": {
+    "multiscale_fusion_eca": {
+      "status": "completed",
+      "gpu": 0,
+      "returncode": 0,
+      "description": "方案1: ECA高效通道注意力 - 用1D卷积替代FC层，自适应核大小"
+    },
+    "multiscale_fusion_dcn": {
+      "status": "completed",
+      "gpu": 1,
+      "returncode": 0,
+      "description": "方案2: DCNv2可变形卷积 - 学习空间采样偏移量和调制因子"
+    },
+    "multiscale_fusion_gc": {
+      "status": "completed",
+      "gpu": 2,
+      "returncode": 0,
+      "description": "方案3: GCNet全局上下文 - 简化Non-local，O(N)复杂度"
+    },
+    "multiscale_fusion_strip_psa": {
+      "status": "failed",
+      "gpu": 3,
+      "returncode": 1,
+      "description": "方案4: Strip Pooling + PSA - 条带池化+极化自注意力"
+    }
+  },
+  "total_time_minutes": 151.3742802143097,
+  "epochs": 16,
+  "data_dir": "dataset/pt_data",
+  "timestamp": "2026-01-17 21:08:32"
+}

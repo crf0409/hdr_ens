@@ -1,0 +1,26 @@
+{
+  "multiscale_fusion_resnet50": {
+    "status": "failed",
+    "gpu": 0,
+    "error": "返回码: -9",
+    "timestamp": "2026-01-17 16:13:32"
+  },
+  "multiscale_fusion_resnet101": {
+    "status": "failed",
+    "gpu": 1,
+    "error": "返回码: -9",
+    "timestamp": "2026-01-17 16:13:32"
+  },
+  "fcn_resnet50": {
+    "status": "failed",
+    "gpu": 2,
+    "error": "返回码: -9",
+    "timestamp": "2026-01-17 16:13:32"
+  },
+  "pspnet_resnet50": {
+    "status": "failed",
+    "gpu": 3,
+    "error": "返回码: -9",
+    "timestamp": "2026-01-17 16:13:32"
+  }
+}
